@@ -1,9 +1,9 @@
-# **1. Story Name:**  “Post” 
+# **1. Story Name:**  "Post"
 **As a:** _User_
 
 **I want:** To post the names of the books that I want to lend or sell or request.
 
-**So that:** Others can be benefitted. And also I can get some money from selling. 
+**So that:** Others can be benefited. And also I can get some money from selling. 
 
 ## **Confirmation/Acceptance Criteria:**
 The user will select the type of the post:
@@ -17,7 +17,7 @@ The user will select the type of the post:
 
 
 
-# **2. Story Name:**  “Search” 
+# **2. Story Name:**  "Search" 
 **As a:** _User_
 
 **I want:** To easily search for books
@@ -29,7 +29,7 @@ The user will select the type of the post:
 
 * User will get the search results displayed 
 
-	Unsuccessful search:
+      Unsuccessful search:
 
 * A message will pop-up stating that the desired book is unavailable.
 
@@ -40,7 +40,7 @@ The user will select the type of the post:
 
 ***
 
-# **3. Story Name:**  “Category” 
+# **3. Story Name:**  "Category" 
 **As a:** _User_
 
 **I need:** the books can be categorized
@@ -60,7 +60,7 @@ The user will select the type of the post:
 
 ***
 
-# **4. Story Name:**  “Sort” 
+# **4. Story Name:**  "Sort" 
 **As a:** _User_
 
 **I need:** an option to sort the books
@@ -77,17 +77,28 @@ The user will select the type of the post:
 
 
 ***
-Book Suggestions 
-As A : User  
-I want : Book Suggestions based on my interests
-So that : I can see and find posts regarding those books
-Confirmation/Acceptance Criteria:
+# **5. Story Name:**  "Book Suggestions" 
+**As a:** _User_
+
+**I need:** Book Suggestions based on my interests
+
+**So that:** I can see and find posts regarding those books 
+
+## Confirmation/Acceptance Criteria:
+
 Suggested books are shown as a list under the name “Book Suggestions” to the user.
 
-Report Post
-As A : User  
-I want : a “Report post” option 
-So that : I can report inappropriate content on the website
-Confirmation/Acceptance Criteria:
-The post report is sent to the system admin for necessary action. 
+***
+# **6. Story Name:**  "Report Post" 
+**As a:** _User_
 
+**I need:** a “Report post” option 
+
+**So that:** I can report inappropriate content on the website 
+
+## Confirmation/Acceptance Criteria:
+
+The post report is sent to the website admin for necessary action. 
+
+
+***
