@@ -1,4 +1,4 @@
-# **Story Name:**  “Post” 
+# **1. Story Name:**  “Post” 
 **As a:** _User_
 **I want:** To post the names of the books that I want to lend or sell or request.
 **So that:** Others can be benefitted. And also I can get some money from selling. 
@@ -13,7 +13,7 @@ The user will select the type of the post:
 
 
 
-# **Story Name:**  “Search” 
+# **2. Story Name:**  “Search” 
 **As a:** _User_
 
 **I want:** To easily search for books 
