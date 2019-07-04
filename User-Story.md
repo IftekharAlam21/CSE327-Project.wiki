@@ -26,7 +26,8 @@ The user will select the type of the post:
 
 ## Confirmation/Acceptance Criteria:
 	Successful search:
--User will get the search results displayed 
+
+* User will get the search results displayed 
 
 	Unsuccessful search:
 
