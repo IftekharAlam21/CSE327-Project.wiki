@@ -40,3 +40,22 @@ The user will select the type of the post:
 
 ***
 
+# **3. Story Name:**  “Category” 
+**As a:** _User_
+
+**I need:** the books can be categorized
+
+**So that:** I can find my desired books easily 
+
+## Confirmation/Acceptance Criteria:
+
+* It will allow the user to see the books by desired categories.
+* There will be categories like Bestsellers, New Releases etc.
+* There will also be categories by genres like Educational, Fiction, Non-Fiction, Thriller, Fantasy, Science fiction, 
+  Romance, Mystery, Detective story etc.
+* If there is no available book for the selected category then the system will show some message like “No such book 
+  available right now”.
+
+
+
+***
