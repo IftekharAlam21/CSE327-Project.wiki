@@ -77,3 +77,17 @@ The user will select the type of the post:
 
 
 ***
+Book Suggestions 
+As A : User  
+I want : Book Suggestions based on my interests
+So that : I can see and find posts regarding those books
+Confirmation/Acceptance Criteria:
+Suggested books are shown as a list under the name “Book Suggestions” to the user.
+
+Report Post
+As A : User  
+I want : a “Report post” option 
+So that : I can report inappropriate content on the website
+Confirmation/Acceptance Criteria:
+The post report is sent to the system admin for necessary action. 
+
