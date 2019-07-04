@@ -59,3 +59,21 @@ The user will select the type of the post:
 
 
 ***
+
+# **4. Story Name:**  “Sort” 
+**As a:** _User_
+
+**I need:** an option to sort the books
+
+**So that:** it shows my desired books first 
+
+## Confirmation/Acceptance Criteria:
+
+* User can be able to sort the whole library by his/her desired parameter.
+* He/she can also sort the books under a particular category. 
+* There will be parameters like “by title”, “by publication date”, “by price”, “by availability”, “by rating” etc.
+* All these parameters will have both increasing and decreasing order.
+
+
+
+***
