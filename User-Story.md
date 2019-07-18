@@ -40,7 +40,7 @@ The user will select the type of the post:
 
 ***
 
-# **3. Story Name:**  "Category" 
+# **3. Story Name:**  " See books in Category" 
 **As a:** _User_
 
 **I need:** the books can be categorized
@@ -77,7 +77,7 @@ The user will select the type of the post:
 
 
 ***
-# **5. Story Name:**  "Book Suggestions" 
+# **5. Story Name:**  "See Book Suggestions" 
 **As a:** _User_
 
 **I need:** Book Suggestions based on my interests
