@@ -17,7 +17,7 @@ Decisions
 Actions
 =======
 
-Action	Allocated team member(s)	deadline
-Finalize decision regarding coding standard	IA, SB, JK	08/07/2019
-Finalize decision regarding unit testing tools	IA, SB, JK	08/07/2019
+Action	                                         Allocated team member(s)	deadline
+Finalize decision regarding coding standard	 IA, SB, JK	                08/07/2019
+Finalize decision regarding unit testing tools	 IA, SB, JK	                08/07/2019
 
