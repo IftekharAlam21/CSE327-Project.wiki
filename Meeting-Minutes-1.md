@@ -10,8 +10,8 @@ End Time: 12:35am
 
 Decisions
 
-*	Use Camel Casing as coding standard
-*	Use PyCharm for unit testing
+*	Use from Camel Casing, pascal Casing and snake casing other coding standards . 
+*	Use of PyCharm for unit testing
 *	Each member will be in the unit testing and coding standard part.
 
 Actions
