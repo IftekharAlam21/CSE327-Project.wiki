@@ -1,5 +1,5 @@
 As we're using python we've come upon several testing tools for it. Two of them are -
-# 1.PyTest:
+# 1.PyTest
 ***
 
 ## Advantages:
@@ -14,3 +14,19 @@ As we're using python we've come upon several testing tools for it. Two of them 
 ## Disadvantages:
 
 The fact that special routines are used by pytest means that you have to compromise with compatibility. You will be able to conveniently write test cases but you won’t be able to use those test cases with any other testing framework.
+
+# 2.Python standard _unittest_ library
+***
+
+## Advantages:
+* The developers are not required to install any additional module since it comes with the box.
+* Unittest is xUnit’s derivative and its working principle is similar to other xUnit frameworks. People who do not have a strong background in Python generally find it comfortable to work.
+* You can run individual test cases in a simpler manner. All you need to do is specify the names on the terminal. The output is concise as well, making the framework flexible when it comes to executing test cases.
+* The test reports are generated within milliseconds.
+
+## Disadvantages:
+* Usually, snake_case is used for naming python codes. But since this framework is inspired a lot from Junit, the traditional camelCase naming method persists. This can be quite confusing.
+* The intent of the test code sometimes become unclear, since it supports abstraction too much.
+* A huge amount of boilerplate code is required.
+
+Keeping all advantages and disadvantages in mind,we decided to go with PyTest for unit testing in our project.
