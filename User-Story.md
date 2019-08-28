@@ -1,7 +1,7 @@
 # **1. Story Name:**  "Post"
 **As a:** _User_
 
-Done By : Suparna Biswas
+**Done By:** Suparna Biswas
 
 **I want:** To post the names of the books that I want to lend or sell or request.
 
