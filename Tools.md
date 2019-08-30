@@ -8,4 +8,5 @@
 ### Language :  Python
 ### Web framework : Django
 ### Database : Sqlite3
-### Testing :
+### Testing : Pytest
+### Documentation : Sphinx
